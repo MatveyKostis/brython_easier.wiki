@@ -1,1 +1,2 @@
-# A documentary for brython_library
+# A documentary for brython_easier
+
