@@ -1,1 +1,1 @@
-Welcome to the Brython_Library wiki!
+Welcome to the brython_easier wiki!
